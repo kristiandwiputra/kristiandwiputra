@@ -28,6 +28,22 @@ A prototype for travel operators in Bandar Lampung. A GPS device records positio
 
 A team project built with React and Django REST Framework. Users can upload a document, review similarity results, revisit earlier analyses and download a PDF report.
 
+<details>
+<summary>AntiKopas · How a document becomes a report</summary>
+
+```mermaid
+flowchart LR
+    A[React upload form] --> B[Django REST API]
+    B --> C[Similarity analysis]
+    C --> D[Analysis results]
+    D --> E[History in React]
+    D --> F[PDF report]
+```
+
+To follow the same document through the application, upload a sample, open the result from history and compare the document title and similarity results with the downloaded PDF.
+
+</details>
+
 ### [Lab notebooks](https://github.com/kristiandwiputra/lab9) · Jupyter
 
 Coursework organized by lab week. Browse [week 9](https://github.com/kristiandwiputra/lab9/tree/main/Minggu9) or [week 10](https://github.com/kristiandwiputra/lab9/tree/main/Minggu10).
@@ -54,6 +70,28 @@ Coursework organized by lab week. Browse [week 9](https://github.com/kristiandwi
 | AWS | Scheduled EC2 shutdowns with EventBridge and Lambda | Checked the instance state after the scheduled run |
 | Storage | Restored an EBS snapshot to a new Linux volume | Mounted the volume and compared the recovered file contents |
 | Automation | Connected Telegram to Google Gemini with n8n and PostgreSQL | Sent test messages through the bot and checked its replies |
+
+<details>
+<summary>Lab walkthroughs · Cisco, AWS, n8n and fiber optics</summary>
+
+### Cisco Modeling Labs — checking connectivity
+
+I mapped the interface names in the lab guide to the interfaces available on the virtual devices. For example, the guide’s `GigabitEthernet0/0/0` corresponded to `Ethernet0/0` in my IOL topology. I checked interface status before testing reachability with ping. A successful ping confirms that the target responded, but it does not identify the route taken.
+
+### AWS — testing recovery and scheduled shutdowns
+
+- **Storage recovery.** I took an EBS snapshot, restored it to a second volume and mounted both volumes separately. The original directory was empty after deletion. Reading `/mnt/data-store2/file.txt` from the restored volume returned `some text has been written`. Checking the contents confirmed that the snapshot preserved the file.
+- **Scheduled shutdown.** An EventBridge schedule invoked a Python Lambda function to stop a lab EC2 instance. I checked the instance state in EC2 and confirmed that it reached `stopped`.
+
+### n8n — tracing a Telegram message
+
+A Telegram message reached my local n8n workflow through a Cloudflare Tunnel. The AI Agent used Gemini to generate a reply and PostgreSQL for conversation memory. I checked the workflow execution and the reply in Telegram. To test memory separately, send a follow-up question that depends on the previous message in the same chat.
+
+### Fiber optics — estimating loss on an FTTH link
+
+**Worked example.** For a 10 km link, I added 3.5 dB of fiber loss, 17 dB for a 1:32 splitter, 1.2 dB for connectors and 0.6 dB for splices. The estimated loss is **22.3 dB**. Allowing a further 3 dB for future changes brings the required budget to **25.3 dB**. These figures illustrate a calculation. Actual link loss requires a field measurement.
+
+</details>
 
 ## Credentials & training
 
