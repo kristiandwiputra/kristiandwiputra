@@ -30,6 +30,9 @@ Coursework organized by lab week. Browse [week 9](https://github.com/kristiandwi
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-102843?style=flat-square&logo=postgresql&logoColor=white)
 ![React](https://img.shields.io/badge/React-102843?style=flat-square&logo=react&logoColor=61DAFB)
 ![Django](https://img.shields.io/badge/Django-102843?style=flat-square&logo=django&logoColor=66E5B4)
+![MQTT](https://img.shields.io/badge/MQTT-102843?style=flat-square&logo=mqtt&logoColor=white)
+![Git](https://img.shields.io/badge/Git-102843?style=flat-square&logo=git&logoColor=FF946F)
+![Jupyter](https://img.shields.io/badge/Jupyter-102843?style=flat-square&logo=jupyter&logoColor=FF946F)
 
 ## Lab notes
 
@@ -40,8 +43,22 @@ Coursework organized by lab week. Browse [week 9](https://github.com/kristiandwi
 | Storage | Restored an EBS snapshot to a new Linux volume | Mounted the volume and compared the recovered file contents |
 | Automation | Connected Telegram to Google Gemini with n8n and PostgreSQL | Sent test messages through the bot and checked its replies |
 
+## Credentials & training
+
+[![MikroTik Certified Network Associate](https://img.shields.io/badge/MikroTik-MTCNA-087E8B?style=flat-square)](https://www.linkedin.com/in/kristian-dwi-putra-83b70b37b/details/certifications/)
+![AWS Academy](https://img.shields.io/badge/AWS_Academy-Cloud_Foundations-B85C00?style=flat-square)
+![Red Hat](https://img.shields.io/badge/Red_Hat-OpenStack_CL110-A32731?style=flat-square)
+![Cisco](https://img.shields.io/badge/Cisco-Introduction_to_Networks-155B88?style=flat-square)
+
+[View credentials and training on LinkedIn](https://www.linkedin.com/in/kristian-dwi-putra-83b70b37b/details/certifications/)
+
 ## GitHub activity
 
-**158 contributions** in the preceding 12 months · **8 public repositories** including this profile. Snapshot taken on 14 December 2026.
+![GitHub statistics](https://github-readme-stats.vercel.app/api?username=kristiandwiputra&show_icons=true&hide_rank=true&hide=stars,prs&card_width=350&theme=tokyonight&hide_border=true)
+![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kristiandwiputra&layout=compact&card_width=390&theme=tokyonight&hide_border=true)
+![Contribution streak](https://streak-stats.demolab.com/?user=kristiandwiputra&hide_total_contributions=true&theme=tokyonight&hide_border=true)
+
+[![Animated contribution calendar, December 2025 to December 2026](./activity.svg)](https://github.com/kristiandwiputra#contributions-activity-heading)
 
 I'm interested in internship opportunities in networking, cloud operations and IT infrastructure. [Connect with me on LinkedIn](https://www.linkedin.com/in/kristian-dwi-putra-83b70b37b/).
+
