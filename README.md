@@ -2,7 +2,7 @@
 
 I'm **Kristian**, a D4 Internet Engineering Technology student at **Politeknik Negeri Lampung**, Indonesia. I like following data from a device to the application that uses it, whether it's a GPS reading sent over MQTT or a Telegram message routed through n8n.
 
-[LinkedIn](https://www.linkedin.com/in/kristian-dwi-putra-83b70b37b/) · [Public repositories](https://github.com/kristiandwiputra?tab=repositories) · [Contribution graph](https://github.com/kristiandwiputra#contributions-activity-heading)
+[LinkedIn](https://www.linkedin.com/in/kristiandwiputra/) · [Public repositories](https://github.com/kristiandwiputra?tab=repositories) · [Contribution graph](https://github.com/kristiandwiputra#contributions-activity-heading)
 
 ## Research & Publications
 
@@ -57,12 +57,12 @@ Coursework organized by lab week. Browse [week 9](https://github.com/kristiandwi
 
 ## Credentials & training
 
-[![MikroTik Certified Network Associate](https://img.shields.io/badge/MikroTik-MTCNA-087E8B?style=flat-square)](https://www.linkedin.com/in/kristian-dwi-putra-83b70b37b/details/certifications/)
+[![MikroTik Certified Network Associate](https://img.shields.io/badge/MikroTik-MTCNA-087E8B?style=flat-square)](https://www.linkedin.com/in/kristiandwiputra/details/certifications/)
 ![AWS Academy](https://img.shields.io/badge/AWS_Academy-Cloud_Foundations-B85C00?style=flat-square)
 ![Red Hat](https://img.shields.io/badge/Red_Hat-OpenStack_CL110-A32731?style=flat-square)
 ![Cisco](https://img.shields.io/badge/Cisco-Introduction_to_Networks-155B88?style=flat-square)
 
-[View credentials and training on LinkedIn](https://www.linkedin.com/in/kristian-dwi-putra-83b70b37b/details/certifications/)
+[View credentials and training on LinkedIn](https://www.linkedin.com/in/kristiandwiputra/details/certifications/)
 
 ## GitHub activity
 
@@ -72,5 +72,5 @@ Coursework organized by lab week. Browse [week 9](https://github.com/kristiandwi
 
 [![Animated contribution calendar, December 2025 to December 2026](./activity.svg)](https://github.com/kristiandwiputra#contributions-activity-heading)
 
-I'm interested in internship opportunities in networking, cloud operations and IT infrastructure. [Connect with me on LinkedIn](https://www.linkedin.com/in/kristian-dwi-putra-83b70b37b/).
+I'm interested in internship opportunities in networking, cloud operations and IT infrastructure. [Connect with me on LinkedIn](https://www.linkedin.com/in/kristiandwiputra/).
 
