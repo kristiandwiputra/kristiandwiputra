@@ -4,6 +4,18 @@ I'm **Kristian**, a D4 Internet Engineering Technology student at **Politeknik N
 
 [LinkedIn](https://www.linkedin.com/in/kristian-dwi-putra-83b70b37b/) · [Public repositories](https://github.com/kristiandwiputra?tab=repositories) · [Contribution graph](https://github.com/kristiandwiputra#contributions-activity-heading)
 
+## Research & Publications
+
+[![IC2IE 2026 co-author](https://img.shields.io/badge/IC2IE_2026-Co--author-087E8B?style=flat-square)](https://ieeexplore.ieee.org/document/11789346)
+
+**[Label-Free Stability Evaluation of Anomaly-Candidate Prioritization in Web Server Access Logs](https://ieeexplore.ieee.org/document/11789346)**
+
+9th International Conference of Computer and Informatics Engineering · Depok, Indonesia · 10 September 2026
+
+Which web server requests should an analyst review first? In this paper, my co-authors and I examine how consistently potential anomalies are prioritized when access logs lack labels identifying normal and anomalous activity.
+
+[Read on IEEE Xplore](https://ieeexplore.ieee.org/document/11789346) · [View the author certificate on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7537971293049073664/)
+
 ## Selected projects
 
 ### [PM-TRAVEL](https://github.com/kristiandwiputra/PM-TRAVEL) · Vehicle tracking and arrival estimates
