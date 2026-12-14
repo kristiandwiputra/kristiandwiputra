@@ -2,6 +2,8 @@
 
 I'm **Kristian**, a D4 Internet Engineering Technology student at **Politeknik Negeri Lampung**, Indonesia. I like following data from a device to the application that uses it, whether it's a GPS reading sent over MQTT or a Telegram message routed through n8n.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-2455E8?style=for-the-badge)](https://kristiandwiputra.github.io/) [![Download CV English](https://img.shields.io/badge/Download_CV-EN-006660?style=for-the-badge)](https://kristiandwiputra.github.io/CV-Kristian-Dwi-Putra-EN.pdf) [![Unduh CV Indonesia](https://img.shields.io/badge/Unduh_CV-ID-006660?style=for-the-badge)](https://kristiandwiputra.github.io/CV-Kristian-Dwi-Putra-ID.pdf)
+
 [LinkedIn](https://www.linkedin.com/in/kristiandwiputra/) · [Public repositories](https://github.com/kristiandwiputra?tab=repositories) · [Contribution graph](https://github.com/kristiandwiputra#contributions-activity-heading)
 
 ## Research & Publications
