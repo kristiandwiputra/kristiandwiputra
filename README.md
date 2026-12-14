@@ -95,6 +95,22 @@ A Telegram message reached my local n8n workflow through a Cloudflare Tunnel. Th
 
 </details>
 
+## Education
+
+**Politeknik Negeri Lampung** · September 2024 – Present  
+Applied bachelor's program (D-IV) in Internet Engineering Technology
+
+<details>
+<summary>Earlier education in Bandar Lampung, Indonesia</summary>
+
+| School | Years attended | Duration | School address |
+| --- | --- | --- | --- |
+| SMK Negeri 1 Bandar Lampung | 2021–2024 | 3 years | Jl. Pulau Morotai No. 33, Jagabaya III, Kec. Way Halim, Kota Bandar Lampung, Lampung 35122 |
+| SMP Xaverius 4 Bandar Lampung | 2018–2021 | 3 years | Jl. Griya Fantasi No. 62, Way Halim Permai, Kec. Way Halim, Kota Bandar Lampung, Lampung 35133 |
+| SD Sejahtera | 2012–2018 | 6 years | Jl. Tirtaria No. 28, Way Kandis, Kec. Tanjung Senang, Kota Bandar Lampung, Lampung 35131 |
+
+</details>
+
 ## Credentials & training
 
 [![MikroTik Certified Network Associate](https://img.shields.io/badge/MikroTik-MTCNA-087E8B?style=flat-square)](https://www.linkedin.com/in/kristiandwiputra/details/certifications/)
